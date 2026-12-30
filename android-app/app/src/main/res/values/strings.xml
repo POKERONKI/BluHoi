@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BluHoi</string>
+    <string name="channel_name">BluHoi Audio</string>
+    <string name="channel_description">Воспроизведение звука с ПК с минимальной задержкой.</string>
+    <string name="notification_title">BluHoi Audio</string>
+    <string name="notification_stopped">Ожидание подключения</string>
+    <string name="action_stop">Стоп</string>
+</resources>

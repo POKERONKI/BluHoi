@@ -1,0 +1,42 @@
+# --- Python / PC client ---
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+# PyInstaller
+dist/
+build/
+*.spec
+
+# --- Android / Gradle ---
+.gradle/
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.iml
+.idea/
+android-app/.idea/
+android-app/.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Signing / secrets ---
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# --- Logs and local config ---
+*.log
+bluhoi.log
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
+.DS_Store

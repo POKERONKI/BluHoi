@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Фолбэк-палитра Android 11: мягкий лавандовый фон и пурпурный акцент. -->
+    <color name="bluhoi_lavender_bg">#FFF3EDF7</color>
+    <color name="bluhoi_accent">#FF6750A4</color>
+    <color name="ic_launcher_background">#FFE8DEF8</color>
+</resources>
